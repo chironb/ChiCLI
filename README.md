@@ -205,3 +205,22 @@ v1.01 - First Post-Final-Release Update! - Jan 7 2022
 v1.00 - Final Release - Jan 1 2022
 - Updated:   This is ready for a version 1.0 release!
 - Fixed:     Added support so that now both stock 1581 drives and JiffyDOS upgraded 1581 drives are detected and handled properly.
+
+## Machine Tools Disclosure
+
+<table>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/chironb/Machine-Generated-Disclosure-Logos"><img src="https://raw.githubusercontent.com/chironb/Machine-Generated-Disclosure-Logos/main/Machine_Logos_Level1_Human_Crafted_150DPI.png" width="220" alt="HUMAN CRAFTED logo"></a></td>
+<td valign="top">
+
+**HUMAN CRAFTED**
+
+Primarily human-made with a modicum, or less, of machine content or influence.
+
+This project is NOT vibe-coded! I wrote the program myself by hand. It was originally written before AI tools existed. The most recent version is still completely untouched by AI tools. 
+
+*[What does this logo mean?](https://github.com/chironb/Machine-Generated-Disclosure-Logos)*
+
+</td>
+</tr>
+</table>
